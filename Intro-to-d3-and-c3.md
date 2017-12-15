@@ -16,7 +16,7 @@
 * [Mike Bostock Examples](https://bl.ocks.org/mbostock)
 
 ## d3 Code Examples:
-(import d3)
+import ```<script src="https://d3js.org/d3.v4.min.js"></script>```
 (d3 select)
 (console.log(d3)
 
