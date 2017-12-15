@@ -9,9 +9,9 @@
 "C3.js is a D3-based reusable chart library" - http://c3js.org/
 
 ## Aspirational Examples:
-[New York Times visualization of Obama's 2013 budget proposal ]( http://www.nytimes.com/interactive/2012/02/13/us/politics/2013-budget-proposal-graphic.html)
-https://www.nytimes.com/interactive/2017/09/09/us/hurricane-irma-records.html (edited) 
-https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html (edited)
+* [New York Times visualization of Obama's 2013 budget proposal ]( http://www.nytimes.com/interactive/2012/02/13/us/politics/2013-budget-proposal-graphic.html)
+* [New York Times Hurricane Irma Visualization](https://www.nytimes.com/interactive/2017/09/09/us/hurricane-irma-records.html)
+* [New York Times Summers Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
 http://christopheviau.com/d3list/
 
 ## d3 Code Examples:
