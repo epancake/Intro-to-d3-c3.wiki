@@ -1,3 +1,5 @@
+The idea is to go from numbers to information to understanding. - Hans Rosling
+
 ## Definitions:
 
 <a href="https://d3js.org"><img src="https://d3js.org/logo.svg" align="right" hspace="5" vspace="3"></a>
