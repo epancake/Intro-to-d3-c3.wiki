@@ -1,4 +1,4 @@
-** Data visualization
+**Data visualization**
 "The idea is to go from numbers to information to understanding." - Hans Rosling
 
 ## Definitions:
