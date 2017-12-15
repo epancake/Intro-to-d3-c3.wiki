@@ -15,12 +15,12 @@
 * [D3.js Github Gallery](https://github.com/d3/d3/wiki/Gallery)
 * [Mike Bostock Examples](https://bl.ocks.org/mbostock)
 
-## d3 Code Examples:
-import ```<script src="https://d3js.org/d3.v4.min.js"></script>```
-(d3 select)
-(console.log(d3)
+## Getting started with d3:
+* Link in your html file: ```<script src="https://d3js.org/d3.v4.min.js"></script>```
+* First chart
 
-## c3 Code Examples
+## Getting started with c3:
+* Download the source here, add the css and js files to your project: [c3 download](https://github.com/c3js/c3/releases/tag/v0.4.18)
 
 
 ## Additional Resources
