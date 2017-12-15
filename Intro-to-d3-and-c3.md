@@ -21,6 +21,7 @@
 
 ## Getting started with c3:
 * Download the source here, add the css and js files to your project: [c3 download](https://github.com/c3js/c3/releases/tag/v0.4.18)
+* Pick a chart here: [Chart Examples](http://c3js.org/examples.html)
 
 
 ## Additional Resources
