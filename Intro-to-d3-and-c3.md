@@ -1,6 +1,3 @@
-[[https://github.com/epancake/Intro-to-d3-c3/blob/master/Logo_D3.svg.png|alt=d3Logo]]
-
-
 <a href="https://d3js.org"><img src="https://d3js.org/logo.svg" align="left" hspace="10" vspace="6"></a>
 **Definitions:**
 
