@@ -1,4 +1,4 @@
-
+[./Logo_D3.svg.png](d3 Logo)
 
 **Definitions:**
 
