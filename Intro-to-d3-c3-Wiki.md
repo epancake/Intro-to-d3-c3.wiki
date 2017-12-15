@@ -9,12 +9,12 @@
 "C3.js is a D3-based reusable chart library" - http://c3js.org/
 
 ## Aspirational Examples:
-* [New York Times visualization of Obama's 2013 budget proposal ]( http://www.nytimes.com/interactive/2012/02/13/us/politics/2013-budget-proposal-graphic.html)
-* [New York Times Hurricane Irma Visualization](https://www.nytimes.com/interactive/2017/09/09/us/hurricane-irma-records.html)
-* [New York Times Summers Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
-* [D3.js Github Gallery](https://github.com/d3/d3/wiki/Gallery)
-* [Mike Bostock Examples](https://bl.ocks.org/mbostock)
-* [Census Bureau data visualisation gallery](https://www.census.gov/dataviz/)
+* [New York Times visualization of President Obama's 2013 budget proposal ]( http://www.nytimes.com/interactive/2012/02/13/us/politics/2013-budget-proposal-graphic.html)
+* [New York Times Hurricane Irma visualization](https://www.nytimes.com/interactive/2017/09/09/us/hurricane-irma-records.html)
+* [New York Times summers getting hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
+* [D3.js Github gallery](https://github.com/d3/d3/wiki/Gallery)
+* [Mike Bostock examples](https://bl.ocks.org/mbostock)
+* [Census Bureau data visualization gallery](https://www.census.gov/dataviz/)
 
 ## Getting started with d3:
 * Link in your html file: ```<script src="https://d3js.org/d3.v3.min.js"></script>```
