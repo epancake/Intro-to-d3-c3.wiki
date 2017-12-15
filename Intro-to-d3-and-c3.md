@@ -16,7 +16,7 @@
 * [Mike Bostock Examples](https://bl.ocks.org/mbostock)
 
 ## Getting started with d3:
-* Link in your html file: ```<script src="https://d3js.org/d3.v4.min.js"></script>```
+* Link in your html file: ```<script src="https://d3js.org/d3.v3.min.js"></script>```
 * First chart:
 ```
 d3.select('p').text('A Fancy Chart!');
