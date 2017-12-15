@@ -30,7 +30,8 @@ d3.select(".chart")
     .enter()
     .append("div")
     .style("width", function(d) {return d + "px"; })
-    .text(function(d) {return '$' + d; })```
+    .text(function(d) {return '$' + d; })
+```
 
 ## Getting started with c3:
 * Download the source here, add the css and js files to your project: [c3 download](https://github.com/c3js/c3/releases/tag/v0.4.18)
