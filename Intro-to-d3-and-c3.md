@@ -1,5 +1,7 @@
 **Definitions:**
-![d3 logo](https://en.wikipedia.org/wiki/File:Logo_D3.svg)
+
+
+
 Data Driven Documents:
 "D3.js is a JavaScript library for manipulating documents based on data." - https://d3js.org/
 
