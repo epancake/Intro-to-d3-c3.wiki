@@ -1,6 +1,4 @@
-[[https://github.com/epancake/Intro-to-d3-c3/blob/master/Logo_D3.svg.png|alt=octocat]]
-
-[./Logo_D3.svg.png](d3 Logo)
+[[https://github.com/epancake/Intro-to-d3-c3/blob/master/Logo_D3.svg.png|alt=d3Logo]]
 
 **Definitions:**
 
