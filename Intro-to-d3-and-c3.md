@@ -17,11 +17,25 @@
 
 ## Getting started with d3:
 * Link in your html file: ```<script src="https://d3js.org/d3.v4.min.js"></script>```
-* First chart
+* First chart:
+```console.log(d3)
+
+d3.select('p').text('A Fancy Chart!');
+
+var data = [30, 86, 168, 281, 303, 365]
+
+d3.select(".chart")
+  .selectAll("div")
+  .data(data)
+    .enter()
+    .append("div")
+    .style("width", function(d) {return d + "px"; })
+    .text(function(d) {return '$' + d; })```
 
 ## Getting started with c3:
 * Download the source here, add the css and js files to your project: [c3 download](https://github.com/c3js/c3/releases/tag/v0.4.18)
 * Pick a chart here: [Chart Examples](http://c3js.org/examples.html)
+
 
 
 ## Additional Resources
