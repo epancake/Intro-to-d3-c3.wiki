@@ -1,6 +1,6 @@
 **Definitions:**
 
-<a href="https://d3js.org"><img src="https://d3js.org/logo.svg" align="left" hspace="5" vspace="3"></a>
+<a href="https://d3js.org"><img src="https://d3js.org/logo.svg" align="right" hspace="5" vspace="3"></a>
 
 ### d3.js: Data Driven Documents:
 "D3.js is a JavaScript library for manipulating documents based on data." - https://d3js.org/
