@@ -1,11 +1,11 @@
-#d3
+# d3
 <a href="https://d3js.org"><img src="https://d3js.org/logo.svg" align="left" hspace="10" vspace="6"></a>
 **Definitions:**
 
 Data Driven Documents:
 "D3.js is a JavaScript library for manipulating documents based on data." - https://d3js.org/
 
-#c3
+# c3
 Comfortable Customizable Controllable
 "C3.js is a D3-based reusable chart library" - http://c3js.org/
 
