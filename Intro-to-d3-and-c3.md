@@ -1,24 +1,24 @@
-**Definitions:**
+## Definitions:
 
 <a href="https://d3js.org"><img src="https://d3js.org/logo.svg" align="right" hspace="5" vspace="3"></a>
 
-### d3.js: Data Driven Documents:
+**d3.js: Data Driven Documents:**
 "D3.js is a JavaScript library for manipulating documents based on data." - https://d3js.org/
-### c3.js: Comfortable Customizable Controllable
+**c3.js: Comfortable Customizable Controllable**
 "C3.js is a D3-based reusable chart library" - http://c3js.org/
 
-**Aspirational Examples:**
+## Aspirational Examples:
 [New York Times visualization of Obama's 2013 budget proposal ]( http://www.nytimes.com/interactive/2012/02/13/us/politics/2013-budget-proposal-graphic.html)
 https://www.nytimes.com/interactive/2017/09/09/us/hurricane-irma-records.html (edited) 
 https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html (edited)
 http://christopheviau.com/d3list/
 
-**d3 Code Examples:**
+## d3 Code Examples:
 (import d3)
 (d3 select)
 (console.log(d3)
 
-**c3 Examples**
+## c3 Code Examples
 
 
 
