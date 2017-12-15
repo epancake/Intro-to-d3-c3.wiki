@@ -23,6 +23,10 @@ import ```<script src="https://d3js.org/d3.v4.min.js"></script>```
 ## c3 Code Examples
 
 
+## Additional Resources
+* [3 minute d3 tutorial video](https://scrimba.com/p/pEKMsN/c3kE4Ta)
+* [d3 documentation](https://github.com/d3/d3/blob/master/API.md)
+
 
 
 
