@@ -18,8 +18,7 @@
 ## Getting started with d3:
 * Link in your html file: ```<script src="https://d3js.org/d3.v4.min.js"></script>```
 * First chart:
-```console.log(d3)
-
+```
 d3.select('p').text('A Fancy Chart!');
 
 var data = [30, 86, 168, 281, 303, 365]
