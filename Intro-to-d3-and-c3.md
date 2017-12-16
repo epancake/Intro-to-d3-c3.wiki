@@ -16,6 +16,7 @@ The idea is to go from numbers to information to understanding. - Hans Rosling
 * [New York Times Summers Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
 * [D3.js Github Gallery](https://github.com/d3/d3/wiki/Gallery)
 * [Mike Bostock Examples](https://bl.ocks.org/mbostock)
+* [US Census Data Visualization Gallery](https://www.census.gov/dataviz/)
 
 ## Getting started with d3:
 * Link in your html file: ```<script src="https://d3js.org/d3.v3.min.js"></script>```
